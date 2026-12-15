@@ -1,4 +1,4 @@
-﻿# 講義スライド共通デザイン定義 v5.0
+﻿# 講義スライド共通デザイン定義 v5.1
 
 > 対象：明治大学の講義スライド（ChatGPT Workを標準とする一貫制作）．
 > この文書は**全講義で変えない骨格**（比率・書体・色・見出し・ページ番号・Takeaway）を定める．図解の選び方と制作手順は [`content_visual_policy_final.md`](content_visual_policy_final.md) にある．図解の詳細は [`diagram_design_policy.md`](diagram_design_policy.md) を必ず併読する．
