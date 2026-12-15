@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
-<rect width="1000" height="260" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570">
+<rect width="1000" height="570" fill="white"/>
 <g font-family="Noto Sans CJK JP,sans-serif" fill="#30323b">
 <text x="22" y="35" font-size="21" fill="#d04255">不十分：説明枠＋別の矢印</text>
 <text x="522" y="35" font-size="21" fill="#2e8b57">改善：長方形＋三角形の一体形状</text>
@@ -8,7 +8,22 @@
 <rect x="166" y="99" width="310" height="84" fill="#f5f5fb" stroke="#d8dce5"/><path d="M166 141H107" fill="none" stroke="#007ab7" stroke-width="2"/><path d="M97 141L109 135L109 147Z" fill="#007ab7"/>
 <text x="321" y="132" font-size="20" text-anchor="middle">h₁ = ReLU(3)</text><text x="321" y="158" font-size="23" text-anchor="middle" fill="#007ab7">= 3</text>
 <circle cx="565" cy="141" r="32" stroke="#007ab7" stroke-width="2" fill="#e0f0f8"/><text x="565" y="149" font-size="25" text-anchor="middle">3</text>
-<path d="M666 99H976V183H666V155L597 141L666 127Z" fill="#f5f5fb" stroke="#007ab7" stroke-width="2" stroke-linejoin="round"/>
-<text x="821" y="132" font-size="20" text-anchor="middle">h₁ = ReLU(3)</text><text x="821" y="158" font-size="23" text-anchor="middle" fill="#007ab7">= 3</text>
+<path d="M666 99H976V183H666V155L597 141L666 127Z" fill="#ffffff" stroke="#41419e" stroke-width="2" stroke-linejoin="round"/>
+<text x="821" y="132" font-size="20" text-anchor="middle" fill="#41419e">h₁ = ReLU(3)</text><text x="821" y="158" font-size="23" text-anchor="middle" fill="#41419e">= 3</text>
 <text x="250" y="230" font-size="18" fill="#555b6a" text-anchor="middle">処理矢印との区別が弱い</text><text x="750" y="230" font-size="18" fill="#555b6a" text-anchor="middle">単一外周・内部境界なし・対象を指す</text>
+<line x1="20" y1="263" x2="980" y2="263" stroke="#d8dce5"/>
+<text x="22" y="300" font-size="22" font-weight="bold" fill="#41419e">枠A：主説明</text>
+<text x="522" y="300" font-size="22" font-weight="bold" fill="#646464">枠B：補足</text>
+<rect x="22" y="322" width="454" height="66" fill="#ffffff" stroke="#41419e" stroke-width="2"/>
+<text x="249" y="363" font-size="22" fill="#41419e" text-anchor="middle">入力の積和から出力を求める</text>
+<rect x="522" y="322" width="454" height="66" fill="#ffffff" stroke="#646464" stroke-width="2"/>
+<text x="749" y="363" font-size="19" fill="#646464" text-anchor="middle">バイアスは省略した例</text>
+<circle cx="65" cy="459" r="25" fill="#ffffff" stroke="#30323b" stroke-width="1.5"/><text x="65" y="466" font-size="22" text-anchor="middle">3</text>
+<path d="M150 420H476V498H150V473L90 459L150 445Z" fill="#ffffff" stroke="#41419e" stroke-width="2" stroke-linejoin="round"/>
+<text x="313" y="466" font-size="22" fill="#41419e" text-anchor="middle">ReLU(3) = 3</text>
+<circle cx="565" cy="459" r="25" fill="#ffffff" stroke="#30323b" stroke-width="1.5"/><text x="565" y="466" font-size="22" text-anchor="middle">3</text>
+<path d="M650 430H976V488H650V470L590 459L650 448Z" fill="#ffffff" stroke="#646464" stroke-width="2" stroke-linejoin="round"/>
+<text x="813" y="466" font-size="19" fill="#646464" text-anchor="middle">入力が正の場合</text>
+<text x="249" y="537" font-size="18" text-anchor="middle" fill="#41419e">枠・文字 #41419E ／ 白地</text>
+<text x="749" y="537" font-size="18" text-anchor="middle" fill="#646464">枠・文字 #646464 ／ 白地</text>
 </g></svg>
