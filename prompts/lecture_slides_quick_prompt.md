@@ -4,7 +4,7 @@
 
 ```text
 GitHub YosukeSugiura/slide-master-ai（main）の
-design_system_general_final.md と content_visual_policy_final.md を読んでください．
+design_system_general_final.md，content_visual_policy_final.md，diagram_design_policy.md を読んでください．
 添付の「スライドテンプレート_v1(2).pptx」を正式な書式に，
 「マルチメディア論_第4回(2).pptx」を完成品質の参考にしてください．
 
@@ -23,7 +23,7 @@ design_system_general_final.md と content_visual_policy_final.md を読んで�
 取得不能な公式素材は理由と代替を記録し，非公開の仕組みは模式図と明記してください．
 冒頭の短い説明で前後のつながりを作り，図・本文・結論の重複は削除してください．
 通常の解説ページには最下部にTakeawayを配置してください．青紫 #41419E の1.25pt枠・白塗り #FFFFFF・源真ゴシックP Bold 24pt・文字色 #41419E・上下左右中央・文末句点なし．
-正式テンプレートのマスター・書体・色・ロゴを維持し，ページ番号だけ右上（ロゴ上の余白）へ移してください．右下の旧番号は削除し，まとめ枠はx=0.01，y=6.25，幅9.98，高さ1インチ（左右端いっぱい，枠線の見切れ防止の余裕のみ，下端余白0.25インチ）に統一してください．本文・図の左右余白0.5インチは維持してください．図注・出典はまとめ枠の上に置いてください．
+正式テンプレートのマスター・書体・色・ロゴを維持し，ページ番号だけ右上（ロゴ上の余白）へ移してください．右下の旧番号は削除し，まとめ枠はx=0.01，幅9.98インチ，1行ならy=6.48，高さ0.60インチを標準にしてください．本文・図の左右余白0.5インチは維持してください．純粋な注釈・出典はまとめ枠の下（8–10pt），理解に必要な凡例・条件は図の近くに置いてください．
 着手前と初稿完成後にGitHubのREADME・現行規定を直接再取得し，成果物を照合してください．
 初稿のレンダリングを点検し，PPTXとページ設計表・素材台帳・
 Claude for PowerPointへの修正指示を納品してください．
@@ -34,7 +34,7 @@ Claude for PowerPointへの修正指示を納品してください．
 
 ```text
 GitHub YosukeSugiura/slide-master-ai（main）の
-design_system_general_final.md と content_visual_policy_final.md に従い，
+design_system_general_final.md，content_visual_policy_final.md，diagram_design_policy.md に従い，
 添付の初稿PPTXを開いて編集してください．
 正式テンプレートとマルチメディア論第4回の見本に合わせ，
 図の大きさ・配置・注釈，文字組み，余白，視線誘導，ページ間の流れを改善してください．
@@ -49,3 +49,5 @@ design_system_general_final.md と content_visual_policy_final.md に従い，
 ```
 
 定義ファイルを取得できない場合は添付版を使用し，取得不能ならその旨を報告してください．
+
+制作・仕上げともに diagram_design_policy.md を必読とし，形状・位置・線種の意味，数式・対応関係，視覚階層を検査する．
