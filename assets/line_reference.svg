@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320"><rect width="960" height="320" fill="#ffffff"/>
+<g font-family="Noto Sans CJK JP,sans-serif" fill="#30323b">
+<text x="32" y="38" font-size="23" fill="#41419e">自作図の線・矢印：最終配置寸法で標準1.5px</text>
+<text x="32" y="83" font-size="19" fill="#646464">避ける例：塗りつぶし矢尻・角ばった線端</text>
+<path d="M48 108H410" fill="none" stroke="#41419e" stroke-width="1.5" stroke-linecap="butt"/><path d="M410 101L425 108L410 115Z" fill="#41419e"/>
+<path d="M510 108H650V90H900" fill="none" stroke="#646464" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="32" y1="145" x2="928" y2="145" stroke="#d8dce5"/>
+<text x="32" y="185" font-size="19" fill="#41419e">標準：開いたV字・丸い線端・丸い折れ点</text>
+<g fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M48 213H425M413 206L425 213L413 220" stroke="#41419e"/><path d="M510 240H650V213H900M888 206L900 213L888 220" stroke="#646464"/></g>
+<text x="32" y="286" font-size="17" fill="#646464">軸と矢尻は同色・同じ線幅。接続先まで連続させる。色と線種は意味に応じて選ぶ。</text>
+</g></svg>
