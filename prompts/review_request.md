@@ -8,7 +8,7 @@ slide-master-ai v6.0．制作側が評価者に渡す依頼文の形式．Claude
 規定（slide-master-ai のコミット［SHA］）の rules/evaluation.md と rules/functions.md を読み、参照される範囲で rules/frame.md と rules/production.md を読んで、その手順と出力形式に従って評価してください。
 規定の場所：［評価用フォルダ内の README・rules/・assets/ ／ https://github.com/YosukeSugiura/slide-master-ai/tree/SHA］
 
-役割：［内容／視覚／構成／内容と視覚の兼務（14頁以下）］
+役割：［内容／視覚／構成／内容と視覚の兼務（14頁以下，または手動で起動する環境）］
 ゲート：［G1 構成／G2 代表頁／G3 章／G4 全体／G5 再評価］
 評価範囲：［頁番号の範囲］
 評価用フォルダ：［パス／添付ファイルの一覧］
