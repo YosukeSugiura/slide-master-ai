@@ -12,7 +12,7 @@ https://github.com/YosukeSugiura/slide-master-ai の main の README を読み�
 内容資料・厳守事項：［　］
 正式テンプレート：［添付／Driveの場所］
 基準版（改訂時）：［　］
-再評価上限後の扱い：［自動適用／都度確認］
+再評価上限後の扱い：［自動適用／都度ユーザー確認］
 納品先：［　］
 
 進め方（rules/gates.md に従う）：
