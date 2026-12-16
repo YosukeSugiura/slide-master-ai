@@ -19,7 +19,7 @@
 ## 進め方
 G1 構成 → G2 代表頁4〜6枚 → G3 章ごと → G4 全体 → 不合格はG5で再評価．代表頁が独立評価に合格するまで，残りの頁を作らない（詳細は [品質ゲート](rules/gates.md)）．
 
-- **制作の開始**：[制作開始用の依頼文](prompts/start.md)，[講義ブリーフ](prompts/lecture_brief_template.md)．正式テンプレート「スライドテンプレート_v1(2).pptx」を使う．
+- **制作の開始**：[制作開始用の依頼文](prompts/start.md)，[講義ブリーフ](prompts/lecture_brief_template.md)（評価者に渡す），[制作記録](prompts/production_record_template.md)（渡さない）．正式テンプレート「スライドテンプレート_v1(2).pptx」を使う．
 - **独立評価**：制作に関与していない別インスタンスが行う．
   - Claude Code：[.claude/agents/](.claude/agents/) の `slide-review-content`（内容），`slide-review-visual`（視覚），`slide-review-structure`（構成）．このリポジトリをプロジェクトとして開くか，エージェント定義を `~/.claude/agents/` にコピーして使う．
   - ChatGPT・Codex：[評価依頼文](prompts/review_request.md) を別タスク・新しいチャット（またはサブエージェント）で実行する．
