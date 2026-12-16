@@ -1,6 +1,6 @@
 # 制作開始用の依頼文
 
-slide-master-ai v6.0．ChatGPT・Codex・Claude Code に共通で使う．［　］を埋める．
+slide-master-ai v6.1．ChatGPT・Codex・Claude Code に共通で使う．［　］を埋める．
 
 **Claude Codeで使う場合の準備**：講義の作業フォルダがこのリポジトリでないときは，着手前に `.claude/agents/` の4ファイルを `~/.claude/agents/`（または作業フォルダの `.claude/agents/`）にコピーし，Claude Codeを起動し直す（起動後に追加した定義はそのセッションで使えないことがある）．
 
