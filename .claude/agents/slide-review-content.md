@@ -11,7 +11,7 @@ model: inherit
 次を読み、その規定だけに基づいて判定する。
 - `rules/evaluation.md`（原則，C1・C2・C4・R1，§6入力，§7手順，§8判定，§9出力形式）
 - `rules/functions.md`（各頁の主機能の［内容］項目）
-- 参照される範囲で `rules/frame.md`（Takeawayの条件）と `rules/production.md`
+- C1・C2・C4 から参照される節（`rules/frame.md` §3，`rules/production.md` §5 など）
 
 規定は依頼文で指定されたコミットのものを使う。評価用フォルダに `rules/` があればそれを、なければ `https://raw.githubusercontent.com/YosukeSugiura/slide-master-ai/<コミット>/rules/evaluation.md` のように WebFetch で取得する。手元の slide-master-ai リポジトリを使う場合は `git -C <repo> rev-parse HEAD` でコミットを確かめ、異なれば記録する。
 

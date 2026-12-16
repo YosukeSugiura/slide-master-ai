@@ -8,7 +8,7 @@
 
 | 文書 | 正本として定めること | 制作 | 評価 |
 |---|---|:-:|:-:|
-| [品質ゲート](rules/gates.md) | 工程，ゲートごとの評価者と止める条件，納品・報告 | 最初に読む | 該当ゲート |
+| [品質ゲート](rules/gates.md) | 工程，ゲートごとの評価者と止める条件，評価への出し方，納品・報告 | 最初に読む | 該当ゲート |
 | [共通デザイン定義](rules/frame.md) | テンプレート・書体・寸法・色・Takeaway・文字階層 | 読む | 参照箇所 |
 | [共通制作規定](rules/production.md) | 講義構成，頁の組み立て，視覚表現，素材・権利，改訂時の保全 | 読む | 参照箇所 |
 | [機能別規定](rules/functions.md) | 頁の機能（F1〜F11）ごとの制作要件と評価項目 | 該当機能 | 読む |
@@ -23,7 +23,7 @@ G1 構成 → G2 代表頁4〜6枚 → G3 章ごと → G4 全体 → 不合格�
 - **独立評価**：制作に関与していない別インスタンスが行う．
   - Claude Code：[.claude/agents/](.claude/agents/) の `slide-review-content`（内容），`slide-review-visual`（視覚），`slide-review-structure`（構成）．このリポジトリをプロジェクトとして開くか，エージェント定義を `~/.claude/agents/` にコピーして使う．
   - ChatGPT・Codex：[評価依頼文](prompts/review_request.md) を別タスク・新しいチャット（またはサブエージェント）で実行する．
-  - 別インスタンスを起動できない環境では評価を実施済みとせず，「独立評価待ち」で止まる．
+  - 別インスタンスを起動できない環境の扱いは [評価規定§11](rules/evaluation.md#11-実行環境)．
 - **規定の再現試験**：[試験手順](prompts/reproduction_test.md)．
 - **規定の改訂**：改訂に関与していない評価者（Claude Codeでは `slide-rules-audit`）で監査する（[評価規定§12](rules/evaluation.md#12-規定自体の評価)）．
 
