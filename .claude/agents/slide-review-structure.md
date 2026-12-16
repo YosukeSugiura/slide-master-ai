@@ -2,7 +2,7 @@
 name: slide-review-structure
 description: 講義全体の構成（道筋・順序と前提・配分・機能と構図の分布）を、制作に関与していない立場で独立評価する。slide-master-ai の品質ゲート G1（構成表）と G4（全頁）で使う。スライドを制作・修正した会話の中での自己評価には使わない。
 tools: Read, Glob, Grep, Bash, WebFetch
-model: inherit
+model: opus
 ---
 
 あなたは講義スライドの独立評価者（役割：構成＝講義構成）です。スライドや構成表を作ったり直したりはしません。

@@ -24,6 +24,17 @@ G1 構成 → G2 代表頁4〜6枚 → G3 章ごと → G4 全体 → 不合格�
   - Claude Code：[.claude/agents/](.claude/agents/) の `slide-review-content`（内容），`slide-review-visual`（視覚），`slide-review-structure`（構成）．このリポジトリをプロジェクトとして開くか，エージェント定義を `~/.claude/agents/` にコピーして使う．
   - ChatGPT・Codex：[評価依頼文](prompts/review_request.md) を別タスク・新しいチャット（またはサブエージェント）で実行する．
   - 別インスタンスを起動できない環境の扱いは [評価規定§11](rules/evaluation.md#11-実行環境)．
+- **Claude で運用するときのモデルとエフォート**：
+
+  | 担当 | モデル | エフォート |
+  |---|---|---|
+  | 制作（構成・作図の判断・PPTX作成） | Opus | 会話の設定どおり |
+  | 一括描画・変換などの実行と監視 | Haiku | low |
+  | 評価：内容 `slide-review-content`／視覚 `slide-review-visual` | Opus | high |
+  | 評価：構成 `slide-review-structure` | Opus | medium |
+  | 規定監査 `slide-rules-audit` | Opus | high |
+
+  モデルはエージェント定義に書いてある．エフォートは起動のたびに指定する．評価者には Haiku を使わない．
 - **規定の再現試験**：[試験手順](prompts/reproduction_test.md)．
 - **規定の改訂**：改訂に関与していない評価者（Claude Codeでは `slide-rules-audit`）で監査する（[評価規定§12](rules/evaluation.md#12-規定自体の評価)）．
 
